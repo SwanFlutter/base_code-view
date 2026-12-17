@@ -1,5 +1,5 @@
 
-## 0.0.8
+## 0.1.0
 
 ### Fixed
 * Auto-detection no longer stops at the first non-detectable language
